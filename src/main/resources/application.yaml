@@ -1,0 +1,20 @@
+# Server Configuration
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+# Spring Configuration
+spring:
+  application:
+    name: contact-manager-app-backend
+  profiles:
+    active: dev
+
+  # JPA Configuration
+  jpa:
+    open-in-view: false
+
+  # Jackson Configuration
+  jackson:
+    time-zone: UTC
